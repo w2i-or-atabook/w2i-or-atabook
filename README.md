@@ -1,5 +1,5 @@
-As you can see I'm horrific in styling and whatnot, but whatev
-sooo.. I also love
+As you can see I'm horrific in styling and whatnot, but whatev.. Here's some more info I guess!!
+I love:
 OKEGOM games (it's just.. Wadanohara and.. that one which we dont talk of here)
 Tattetail,
 ZENO REMAKE,
